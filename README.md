@@ -59,7 +59,7 @@ A Super Mario style platformer written in **x86 Assembly (NASM)**, running in **
 1. Put `mario.asm`, `member1.asm`, `member2.asm`, `member3.asm` and `nasm.exe` in one folder.
 2. Open DOSBox and run:
 ```
-mount c c:\coalgame
+mount c c:\Super-Mario-Game
 c:
 nasm mario.asm -f bin -o mario.com
 mario.com

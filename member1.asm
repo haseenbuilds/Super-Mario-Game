@@ -160,7 +160,7 @@ s_exit:     db "EXIT",0
 s_arrow:    db ">",0
 s_hint1:    db "ARROWS MOVE  SHIFT RUN",0
 s_hint2:    db "SPACE JUMP  P PAUSE",0
-s_team:     db "BY: NAME1 AND NAME2",0
+s_team:     db "BY: HaseenUllah,Samreen Aliha",0
 s_paused:   db "PAUSED",0
 s_world2:   db "WORLD 1-1",0
 s_gameover: db "GAME OVER",0
