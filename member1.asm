@@ -1,12 +1,8 @@
 ; =====================================================================
 ;  MARIO.ASM  -  Super Mario Engine  (EL2003 COAL Semester Project)
-;  NASM, 16-bit real mode, .COM file, run in DOSBox
-;  Build : nasm mario.asm -f bin -o mario.com
-;  Only db / dw / dd data directives, no local (dot) labels, no EQU,
-;  no instructions beyond the course book (chapters 1 to 10).
 ; =====================================================================
 [org 0x0100]
-        jmp  start
+ jmp  start
 
 ; =====================================================================
 ; MODULE 1 : DATA  (named constants kept as words, grouped by purpose)
@@ -160,7 +156,7 @@ s_exit:     db "EXIT",0
 s_arrow:    db ">",0
 s_hint1:    db "ARROWS MOVE  SHIFT RUN",0
 s_hint2:    db "SPACE JUMP  P PAUSE",0
-s_team:     db "BY: HaseenUllah,Samreen Aliha",0
+s_team:     db "BY: HASEEN, SAMREEN, ALIHA",0
 s_paused:   db "PAUSED",0
 s_world2:   db "WORLD 1-1",0
 s_gameover: db "GAME OVER",0
@@ -182,7 +178,7 @@ title_texts: dw 72,44,s_title1,14,2
              dw 88,104,s_hint2,15,1
              dw 88,118,s_start,15,2
              dw 88,142,s_exit,15,2
-             dw 84,162,s_team,28,1
+             dw 56,162,s_team,28,1
              dw 0,0,0,0,0
 hud_labels:  dw 4,0,s_score,15,1
              dw 64,0,s_coins,15,1
